@@ -1,0 +1,15 @@
+# 敏感信息：API Key 绝不能上传
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# 其他
+.ipynb_checkpoints/
+*.log

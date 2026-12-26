@@ -1,0 +1,8 @@
+﻿requests
+openai
+gradio
+pypdf
+faiss-cpu
+numpy
+pandas
+python-dotenv
